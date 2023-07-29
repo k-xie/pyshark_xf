@@ -5,12 +5,14 @@
 
 #### 软件架构
 软件架构说明
+来源自https://pypi.org/project/pyshark/
+本模块主要是基于pyshark进行的汉化改编，仅供个人使用和参考，具体权益请参考pyshark官网；
 
 
 #### 安装教程
 
-1.  xxxx
-2.  xxxx
+1.  下载zip包
+2.  将解压文件夹作为模块引入
 3.  xxxx
 
 #### 使用说明
