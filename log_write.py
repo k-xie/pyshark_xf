@@ -4,9 +4,9 @@
 @author:谢坤
 @contact: 1341409330@qq.com
 @software: PyCharm
-@file: login.py
+@file: log_write.py
 @time: 2023/7/17
-@description: 压力测试日志书写模块
+@description: 自动化测试/抓包日志书写模块
 """
 import datetime
 import json
